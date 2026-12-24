@@ -511,6 +511,16 @@
     .kay-box.shake{animation:kayShake .4s}
     @keyframes kayShake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
     @media print{#kayModal{display:none!important}}
+
+    @media (min-width:1201px){
+      body:not(.tree-on) .page-layout{justify-content:center}
+      body:not(.tree-on) .cal-column{flex:0 1 min(100%,1400px,calc((100vh - 48px) * 1.4));margin:0 auto}
+    }
+
+    html{background:#dfe5f3}
+    body:not(.tree-on){background:radial-gradient(ellipse at 50% 25%,#f8faff 0%,#e6ebf7 55%,#d2dbef 100%) fixed!important}
+    body.tree-on{background:radial-gradient(ellipse at 50% 54%,#115046,#06262a 48%,#020d16 90%) fixed!important}
+    html:has(body.tree-on){background:#020d16}
   </style>
 </head>
 <body class="min-h-screen py-6 px-3 sm:px-6">
